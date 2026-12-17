@@ -2,6 +2,8 @@
 
 **The shortest path between two of your screens.**
 
+**Try it: [hop.patil-nish.workers.dev](https://hop.patil-nish.workers.dev)**
+
 I kept emailing links to myself. Or sending them to myself on WhatsApp, or
 AirDropping when it worked, or typing a URL into my phone character by character
 while reading it off my laptop. Everyone does some version of this and nobody
